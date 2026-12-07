@@ -267,7 +267,7 @@ npm run dev
 
  Email: **sbharaskar8485@gmail.com**
 
- Portfolio: **https://shyam-neon.vercel.app**
+ Portfolio: **https://shyambharaskar.vercel.app/**
 
  GitHub: **https://github.com/Sham1718**
 
