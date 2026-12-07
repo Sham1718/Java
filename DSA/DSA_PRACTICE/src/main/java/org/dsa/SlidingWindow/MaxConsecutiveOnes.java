@@ -23,6 +23,5 @@ public class MaxConsecutiveOnes {
         int k=2;
 
         System.out.println(maxOnes(arr,k));
-
     }
 }
